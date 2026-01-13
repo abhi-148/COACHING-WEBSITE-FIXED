@@ -1,0 +1,99 @@
+.course-details {
+  background: #f5f7fb;
+}
+
+/* BANNER */
+.course-banner {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  padding: 80px 10%;
+}
+
+.course-banner h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.course-banner p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* BUTTON */
+.enroll-btn {
+  background: #ffdd57;
+  color: black;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.enroll-btn.big {
+  font-size: 18px;
+}
+
+/* TRUST */
+.trust-badges {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+  padding: 40px 10%;
+  background: white;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* SYLLABUS */
+.syllabus {
+  padding: 60px 10%;
+}
+
+.syllabus h2 {
+  margin-bottom: 20px;
+}
+
+.accordion-item {
+  background: white;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.accordion-header {
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  background: #eef2ff;
+}
+
+.accordion-body {
+  padding: 18px;
+  background: white;
+}
+
+/* MENTOR */
+.mentor {
+  padding: 60px 10%;
+  background: white;
+}
+
+.mentor-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.mentor-card img {
+  width: 100px;
+}
+
+/* CTA */
+.final-cta {
+  padding: 60px 10%;
+  background: #2563eb;
+  color: white;
+  text-align: center;
+}

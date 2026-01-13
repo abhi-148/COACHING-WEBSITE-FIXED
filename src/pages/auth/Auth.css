@@ -1,0 +1,98 @@
+.auth-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card {
+  background: #fff;
+  width: 100%;
+  max-width: 420px;
+  padding: 36px;
+  border-radius: 18px;
+  box-shadow: 0 24px 48px rgba(0,0,0,0.2);
+}
+
+.auth-card h1 {
+  color: #1e40af;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 18px;
+}
+
+/* Role */
+.role-switch {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.role-switch button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #2563eb;
+  background: #fff;
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.role-switch .active {
+  background: #2563eb;
+  color: #fff;
+}
+
+/* Form */
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-card input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.primary {
+  margin-top: 6px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 14px;
+}
+
+/* Toggle */
+.toggle {
+  margin-top: 14px;
+  text-align: center;
+  color: #555;
+}
+
+.toggle span {
+  color: #2563eb;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.trust {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+}

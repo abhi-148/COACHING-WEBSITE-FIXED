@@ -1,0 +1,71 @@
+.enroll-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.enroll-card {
+  background: white;
+  padding: 40px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.enroll-card h1 {
+  margin-bottom: 10px;
+  color: #1e40af;
+}
+
+.course-name {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.enroll-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.enroll-card input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.enroll-card button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.trust-strip {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+}
+
+/* SUCCESS */
+.enroll-success {
+  min-height: 100vh;
+  background: #f5f7fb;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.enroll-success h1 {
+  color: #16a34a;
+  margin-bottom: 10px;
+}

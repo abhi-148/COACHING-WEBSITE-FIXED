@@ -1,0 +1,97 @@
+.manage-courses {
+  padding: 40px 6%;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+.manage-courses h1 {
+  color: #1e40af;
+}
+
+.subtitle {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+/* FORM */
+.course-form {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+  margin-bottom: 30px;
+}
+
+.course-form input,
+.course-form select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.course-form button {
+  grid-column: span 3;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* TABLE */
+.course-table {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+.actions button {
+  margin-right: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.edit {
+  background: #facc15;
+}
+
+.delete {
+  background: #dc2626;
+  color: white;
+}
+
+.empty {
+  text-align: center;
+  color: #777;
+}
+@media (max-width: 768px) {
+  table {
+    font-size: 13px;
+  }
+
+  th, td {
+    padding: 10px;
+  }
+
+  .filter-bar {
+    flex-direction: column;
+  }
+}
